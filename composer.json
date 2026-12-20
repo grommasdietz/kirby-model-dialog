@@ -26,7 +26,7 @@
     "repositories": [
         {
             "type": "vcs",
-            "url": "https://github.com/grommasdietz/kirby-state-field"
+            "url": "https://github.com/grommasdietz/kirby-field-state"
         }
     ],
     "autoload": {
@@ -43,11 +43,11 @@
         "vimeo/psalm": "^7.13.2",
         "friendsofphp/php-cs-fixer": "^3.93",
         "getkirby/cms": "^6.0.1",
-        "grommasdietz/kirby-state-field": "dev-main"
+        "grommasdietz/kirby-field-state": "dev-main"
     },
     "suggest": {
-        "grommasdietz/kirby-open": "Adds open: dialog to lists, pickers, buttons and tags in tables",
-        "grommasdietz/kirby-state-field": "Shows state fields as buttons in the header of the dialog"
+        "grommasdietz/kirby-blueprint-open": "Adds open: dialog to lists, pickers, buttons and tags in tables",
+        "grommasdietz/kirby-field-state": "Shows state fields as buttons in the header of the dialog"
     },
     "config": {
         "optimize-autoloader": true,

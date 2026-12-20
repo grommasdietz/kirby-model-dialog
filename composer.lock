@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "554fca6bde178806c77cc25ad8a5f5cf",
+    "content-hash": "e9798b5daa4089df1e6c9e7c723a7240",
     "packages": [
         {
             "name": "getkirby/composer-installer",
@@ -2141,17 +2141,17 @@
             "published-time": "2026-12-17T11:53:49+00:00"
         },
         {
-            "name": "grommasdietz/kirby-state-field",
+            "name": "grommasdietz/kirby-field-state",
             "version": "dev-main",
             "source": {
                 "type": "git",
-                "url": "git@github.com:grommasdietz/kirby-state-field.git",
-                "reference": "0c6106ed62fa82dd8a402670116d15188b2d332f"
+                "url": "https://github.com/grommasdietz/kirby-field-state.git",
+                "reference": "6384972e95192aed848bae233e28ed8f8941a366"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/grommasdietz/kirby-state-field/zipball/0c6106ed62fa82dd8a402670116d15188b2d332f",
-                "reference": "0c6106ed62fa82dd8a402670116d15188b2d332f",
+                "url": "https://api.github.com/repos/grommasdietz/kirby-field-state/zipball/6384972e95192aed848bae233e28ed8f8941a366",
+                "reference": "6384972e95192aed848bae233e28ed8f8941a366",
                 "shasum": ""
             },
             "require": {
@@ -2259,7 +2259,7 @@
                 ]
             },
             "license": [
-                "proprietary"
+                "MIT"
             ],
             "authors": [
                 {
@@ -2277,11 +2277,11 @@
                 "kirby6"
             ],
             "support": {
-                "issues": "https://github.com/grommasdietz/kirby-state-field/issues",
-                "source": "https://github.com/grommasdietz/kirby-state-field",
-                "docs": "https://github.com/grommasdietz/kirby-state-field/blob/main/README.md"
+                "issues": "https://github.com/grommasdietz/kirby-field-state/issues",
+                "source": "https://github.com/grommasdietz/kirby-field-state",
+                "docs": "https://github.com/grommasdietz/kirby-field-state/blob/main/README.md"
             },
-            "time": "2026-12-20T19:39:34+00:00"
+            "time": "2026-12-20T22:35:00+00:00"
         },
         {
             "name": "kelunik/certificate",
@@ -8132,7 +8132,7 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
-        "grommasdietz/kirby-state-field": 20
+        "grommasdietz/kirby-field-state": 20
     },
     "prefer-stable": false,
     "prefer-lowest": false,
