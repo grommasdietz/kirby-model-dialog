@@ -6,7 +6,7 @@ import "./index.css";
  *
  * It is Kirby's form dialog with the title of the page, the buttons of
  * fields such as its state and a button to open the whole page. The
- * listener `expand` decides where it opens, see kirby-open. Without one,
+ * listener `expand` decides where it opens, see kirby-blueprint-open. Without one,
  * the button leads to the page view. `expand=false` in the query hides it.
  */
 (() => {
@@ -18,7 +18,7 @@ import "./index.css";
 				extends: "k-form-dialog",
 				provide() {
 					return {
-						// for buttons that save on their own, see kirby-state-field
+						// for buttons that save on their own, see kirby-field-state
 						modelDialog: this
 					};
 				},
