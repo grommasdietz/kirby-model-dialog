@@ -7,7 +7,7 @@ Office plugin of Grommas Dietz, in a repository of its own since 2026-12-20. It 
 - Plugin entry: `index.php` registers `App::plugin('grommasdietz/model-dialog', ...)`. PHP classes live in `lib/` under `GrommasDietz\ModelDialog\`. Panel source in `src/` builds with kirbyup into `index.js` and `index.css`.
 - Keep the handle `grommasdietz/model-dialog`, its options `grommasdietz.model-dialog.*` and the names of blueprints, fields and stored values stable. Sites already configure and store them.
 - `tests/dialog.php` holds the checks of the plugin from its time in the office site. It boots Kirby with the root Composer dependencies, the checkout, the plugins in `site/plugins` and the test plugins in `tests/Fixtures/plugins`. Move checks into PHPUnit tests when you change them.
-- The checks also cover `kirby-state-field`, which this plugin works with. Composer installs it for development only, from its private repository. CI needs the `GH_COMPOSER_TOKEN` secret for it.
+- Psalm and the checks also cover `kirby-state-field`, which this plugin works with. Composer installs it for development only, from its private repository. CI needs the `GH_COMPOSER_TOKEN` secret for it.
 - Plugins that only add to this one are in `suggest`. The plugin works without them.
 - **One distribution policy.** Dependency-free plugins may use GitHub tag archives. Plugins with unbundled runtime dependencies are Composer-only. Do not upload redundant source or vendor-inclusive ZIP assets.
 - **Synchronized versions.** The Git tag, `composer.json` and the private tooling-only `package.json` contain the same version. Semantic Release updates them together. Releases stay off in `ci.yml` until the plugin is published. Use `pnpm run build:check` to detect stale Panel assets.
