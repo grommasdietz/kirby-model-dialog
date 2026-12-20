@@ -4,7 +4,7 @@
   "require": {
     "getkirby/cms": "^6.0",
     "getkirby/composer-installer": "^1.2",
-    "grommasdietz/kirby-field-state": "dev-main",
+    "grommasdietz/kirby-field-state": "^1.0",
     "php": "^8.3"
   },
   "config": {
@@ -23,11 +23,5 @@
     "psr-4": {
       "GrommasDietz\\ModelDialog\\": "../lib/"
     }
-  },
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/grommasdietz/kirby-field-state"
-    }
-  ]
+  }
 }

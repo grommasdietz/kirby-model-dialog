@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0abfa2a9a67e6307703782b0aa4ce3a2",
+    "content-hash": "fb24ba7378152c8159cece5f61861aa8",
     "packages": [
         {
             "name": "christian-riesen/base32",
@@ -540,16 +540,16 @@
         },
         {
             "name": "grommasdietz/kirby-field-state",
-            "version": "dev-main",
+            "version": "1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/grommasdietz/kirby-field-state.git",
-                "reference": "6384972e95192aed848bae233e28ed8f8941a366"
+                "reference": "bdeb5114125c3cc900f9c657718617eb34cdc9f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/grommasdietz/kirby-field-state/zipball/6384972e95192aed848bae233e28ed8f8941a366",
-                "reference": "6384972e95192aed848bae233e28ed8f8941a366",
+                "url": "https://api.github.com/repos/grommasdietz/kirby-field-state/zipball/bdeb5114125c3cc900f9c657718617eb34cdc9f5",
+                "reference": "bdeb5114125c3cc900f9c657718617eb34cdc9f5",
                 "shasum": ""
             },
             "require": {
@@ -568,7 +568,6 @@
             "suggest": {
                 "grommasdietz/kirby-model-dialog": "Opens a page in a dialog from the steps of a state"
             },
-            "default-branch": true,
             "type": "kirby-plugin",
             "extra": {
                 "kirby": {
@@ -580,82 +579,7 @@
                     "GrommasDietz\\StateField\\": "lib/"
                 }
             },
-            "scripts": {
-                "setup": [
-                    "@php tools/playground-secrets.php",
-                    "composer install -d playground",
-                    "composer install"
-                ],
-                "test": [
-                    "@test:unit",
-                    "@test:integration",
-                    "@test:smoke",
-                    "@test:checks"
-                ],
-                "test:unit": [
-                    "./vendor/bin/phpunit --testsuite Unit"
-                ],
-                "test:integration": [
-                    "./vendor/bin/phpunit --testsuite Integration"
-                ],
-                "test:smoke": [
-                    "php tests/run.php"
-                ],
-                "test:checks": [
-                    "@php tests/state.php"
-                ],
-                "test:coverage": [
-                    "./vendor/bin/phpunit --coverage-text"
-                ],
-                "psalm": [
-                    "./vendor/bin/psalm --no-cache --show-info=true"
-                ],
-                "lint": [
-                    "./vendor/bin/php-cs-fixer fix --dry-run --diff"
-                ],
-                "lint:fix": [
-                    "./vendor/bin/php-cs-fixer fix"
-                ],
-                "format": [
-                    "@lint:fix"
-                ],
-                "playground:reset": [
-                    "php tools/reset-playground.php --plugins"
-                ],
-                "playground:seed": [
-                    "php tools/seed-playground.php"
-                ],
-                "release:check": [
-                    "node tools/verify-release-archive.mjs"
-                ],
-                "verify": [
-                    "@verify:composer",
-                    "@lint",
-                    "@psalm",
-                    "@test",
-                    "@notices:check"
-                ],
-                "notices:generate": [
-                    "php tools/generate-third-party-notices.php"
-                ],
-                "post-update-cmd": [
-                    "@notices:generate"
-                ],
-                "update:dev": [
-                    "@composer update phpunit/phpunit vimeo/psalm friendsofphp/php-cs-fixer getkirby/cms --with-all-dependencies"
-                ],
-                "playground:update": [
-                    "@composer --working-dir=playground update --with-all-dependencies"
-                ],
-                "verify:composer": [
-                    "@composer validate --strict --no-check-version",
-                    "@composer check-platform-reqs"
-                ],
-                "notices:check": [
-                    "@notices:generate",
-                    "git diff --exit-code -- THIRD_PARTY_NOTICES.md"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -675,11 +599,12 @@
                 "kirby6"
             ],
             "support": {
+                "docs": "https://github.com/grommasdietz/kirby-field-state/blob/main/README.md",
                 "issues": "https://github.com/grommasdietz/kirby-field-state/issues",
-                "source": "https://github.com/grommasdietz/kirby-field-state",
-                "docs": "https://github.com/grommasdietz/kirby-field-state/blob/main/README.md"
+                "source": "https://github.com/grommasdietz/kirby-field-state"
             },
-            "time": "2026-12-20T22:35:00+00:00"
+            "time": "2026-12-20T22:38:51+00:00",
+            "published-time": "2026-12-20T23:23:24+00:00"
         },
         {
             "name": "laminas/laminas-escaper",
@@ -1537,9 +1462,7 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "grommasdietz/kirby-field-state": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
