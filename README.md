@@ -1,26 +1,35 @@
-# Model Dialog
+# Kirby Model Dialog
 
 Edits the fields of a page in a dialog, like Kirby's dialog for new pages. It suits a related record, such as the client of a project: change a value, save and go on where you were.
 
-The plugin only provides the dialog. Fields, buttons and other plugins decide when to open it. In this project, [custom-open](../custom-open/README.md) adds the `open: dialog` option to lists, pickers, buttons and the tags in tables.
-
-## Classification
-
-- Scope: `project-specific (custom)`
-- Mode: `opt-in`
+The plugin only provides the dialog. Fields, buttons and other plugins decide when to open it. In this project, [kirby-open](https://github.com/grommasdietz/kirby-open#readme) adds the `open: dialog` option to lists, pickers, buttons and the tags in tables.
 
 ## Requirements
 
 - Kirby 6.0.1 or later, below 7. Checked against Kirby 6.0.2
+- PHP 8.3 or later
+
+## Installation
+
+The repository is private for now. Add it to the `composer.json` of the site and require the plugin:
+
+```bash
+composer config repositories.kirby-model-dialog vcs https://github.com/grommasdietz/kirby-model-dialog
+composer require grommasdietz/kirby-model-dialog:dev-main
+```
+
+Composer suggests these plugins, which work together with this one:
+
+- [kirby-open](https://github.com/grommasdietz/kirby-open#readme): Adds `open: dialog` to lists, pickers, buttons and tags in tables
 
 ---
 
 ## Drawer or dialog
 
-| Way                                                  | Opens in | Shows                                  |
-| ---------------------------------------------------- | -------- | -------------------------------------- |
-| Down the tree, from a list to a page and its subpages | [Drawer](../custom-model-drawer/README.md) | The whole page with its tabs |
-| Across to a related page                             | Dialog   | The fields of the page, without its own related pages |
+| Way                                                   | Opens in                                                            | Shows                                                 |
+| ----------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------- |
+| Down the tree, from a list to a page and its subpages | [Drawer](https://github.com/grommasdietz/kirby-model-drawer#readme) | The whole page with its tabs                          |
+| Across to a related page                              | Dialog                                                              | The fields of the page, without its own related pages |
 
 Related pages link to each other in both directions, so drawers would pile up without end. The dialog has no further links, so there is only one at a time.
 
@@ -73,7 +82,7 @@ this.$panel.dialog.open("pages/office+clients+acme/edit", {
 
 ### Buttons in the header
 
-A field that the page shows as a button in its header is a button in the header of the dialog as well, such as the field `phase` of [custom-state-field](../custom-state-field/README.md) with this blueprint:
+A field that the page shows as a button in its header is a button in the header of the dialog as well, such as the field `phase` of [kirby-state-field](https://github.com/grommasdietz/kirby-state-field#readme) with this blueprint:
 
 ```yaml
 buttons:
@@ -91,7 +100,7 @@ The dialog shows all fields of the page that Kirby allows in its dialog for new 
 
 Pickers, structures, layouts, blocks and other fields that open dialogs or drawers are left out. The Panel only keeps the last dialog, so the form would be gone when the choice comes back. A `textarea` has no toolbar for the same reason.
 
-Another plugin can add its field type with `PageCreateDialogController::$fieldTypes`, as [custom-state-field](../custom-state-field/README.md) does. It then works in both dialogs. `PageEditDialogController::$buttonTypes` does the same for the component of a button in the header.
+Another plugin can add its field type with `PageCreateDialogController::$fieldTypes`, as [kirby-state-field](https://github.com/grommasdietz/kirby-state-field#readme) does. It then works in both dialogs. `PageEditDialogController::$buttonTypes` does the same for the component of a button in the header.
 
 ### Saving
 
@@ -118,7 +127,7 @@ Without the permission to update the page, or while another user edits it, the f
 
 ## Tests
 
-`composer verify:model-dialog` runs [tests/dialog.php](tests/dialog.php), which is part of `composer verify`. It creates a temporary site and checks the fields, conditions, buttons, saving, unsaved changes, locks, permissions and languages.
+`composer test:checks` runs [tests/dialog.php](tests/dialog.php), which is part of `composer verify`. It creates a temporary site and checks the fields, conditions, buttons, saving, unsaved changes, locks, permissions and languages.
 
 ---
 
@@ -132,4 +141,4 @@ Without the permission to update the page, or while another user edits it, the f
 
 ## License
 
-[GD Proprietary License](LICENSE.md) © 2026 Grommas Dietz
+[GD Commercial Plugin License](LICENSE.md) © 2026 Grommas Dietz

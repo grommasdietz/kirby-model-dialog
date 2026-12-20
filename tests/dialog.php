@@ -6,9 +6,9 @@ use Kirby\Exception\FormValidationException;
 use Kirby\Exception\PermissionException;
 use Kirby\Filesystem\Dir;
 
-// Runs the dialog with the plugins of the site, as the Panel would
-$base = dirname(__DIR__, 4);
-require $base . '/vendor/autoload.php';
+// Runs the dialog with the plugins it is installed with for development, as the Panel would
+require dirname(__DIR__) . '/vendor/autoload.php';
+$plugins = require __DIR__ . '/Support/plugins.php';
 $root = sys_get_temp_dir() . '/model-dialog-' . bin2hex(random_bytes(6));
 
 $check = static function (bool $condition, string $message): void {
@@ -34,9 +34,9 @@ $fails = static function (Closure $action, string $class, string $message): Thro
 $text = ['type' => 'text', 'translate' => false];
 
 // a fresh app for each request
-$boot = static function (array $body = [], string $user = 'admin', string $language = 'en') use ($base, $root, $text): App {
+$boot = static function (array $body = [], string $user = 'admin', string $language = 'en') use ($plugins, $root, $text): App {
     $app = new App([
-        'roots'      => ['index' => $root, 'plugins' => $base . '/site/plugins', 'runtime' => $root . '/runtime'],
+        'roots'      => ['index' => $root, 'plugins' => $plugins, 'runtime' => $root . '/runtime'],
         'languages'  => [['code' => 'en', 'name' => 'English', 'default' => true], ['code' => 'de', 'name' => 'Deutsch']],
         'options'    => ['languages' => true],
         'blueprints' => [
