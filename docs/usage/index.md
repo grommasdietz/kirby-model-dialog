@@ -2,7 +2,7 @@
 
 Edits the fields of a page in a dialog, like Kirby's dialog for new pages. It suits a related record, such as the author of a book: change a value, save and go on where you were.
 
-The plugin only provides the dialog. Fields, buttons and other plugins decide when to open it. [Kirby Blueprint Open](https://github.com/grommasdietz/kirby-blueprint-open) adds the `open: dialog` option to lists, pickers, buttons and the tags in tables.
+The plugin only provides the dialog. Fields, buttons and other plugins decide when to open it. [Kirby Open Option](https://github.com/grommasdietz/kirby-option-open), which Composer installs with it, adds the `open: dialog` option to lists, pickers, buttons and the tags in tables.
 
 ---
 

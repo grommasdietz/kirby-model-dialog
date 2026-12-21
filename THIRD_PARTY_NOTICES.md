@@ -7,6 +7,7 @@ Kirby Model Dialog uses the following third-party dependencies:
 ## PHP dependencies (Composer)
 
 - getkirby/composer-installer — MIT — https://getkirby.com
+- grommasdietz/kirby-option-open — MIT
 
 ## Manually curated notices
 
