@@ -47,7 +47,7 @@ $boot = static function (array $body = [], string $user = 'admin', string $langu
                 'phone'    => $text,
                 'extra'    => [...$text, 'required' => true, 'when' => ['kind' => 'b']],
                 'note'     => ['type' => 'textarea'],
-                'related'  => ['type' => 'pages', 'translate' => false],
+                'related'  => ['type' => 'pagepicker', 'translate' => false],
                 'rows'     => ['type' => 'structure', 'fields' => ['name' => ['type' => 'text']]],
                 'secret'   => ['type' => 'hidden'],
                 // conditions on fields that are not part of the dialog
