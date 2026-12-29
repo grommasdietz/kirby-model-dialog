@@ -44,7 +44,6 @@ final class PageEditDialogController extends PageDialogController
      * @var array<string, mixed>
      */
     private array $values;
-
     private PageViewController $view;
 
     public function __construct(Page $page)
@@ -262,7 +261,7 @@ final class PageEditDialogController extends PageDialogController
     {
         try {
             $this->page->guards()->ensureAvailable('update');
-        } catch (AbilityException | PermissionException $exception) {
+        } catch (AbilityException|PermissionException $exception) {
             return $exception->getMessage();
         }
 
